@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Training log</title>
+<meta name="description" content="Log your sets from your coach's plan, straight into your Google Sheet.">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self' https://sheets.googleapis.com; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="theme-color" content="#1d1d1d">
+<meta name="apple-mobile-web-app-title" content="Training log">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="icon-180.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="app.css">
+</head><body>
+<section class="gate in" id="gate" hidden><h1 id="gt"></h1><p id="gp" role="status"></p><button class="go" id="gb"></button></section>
+<header hidden><div class="in"><div class="bar"><h1 id="title">Training log</h1><select id="week" aria-label="Week" hidden></select><button id="more">Settings</button></div><div id="days" role="tablist"></div></div></header>
+<main class="in" hidden>
+<div class="line"><p id="state" role="status"></p><button id="sync" hidden>Check sheet</button></div>
+<section class="setup" id="setup" hidden>
+<div id="s-in"><h2>Sign in again to update the sheet</h2><p>Google sign-ins last about an hour. You can carry on logging without one, and your numbers are sent when you sign in.</p><button class="go" id="signin">Sign in with Google</button></div>
+</section>
+<div id="list"></div>
+<section class="send" id="send" hidden><h2>Your notes</h2><p>Notes stay on this device, because your coach's cues are in the sheet's notes column. Copy them to send to your coach.</p><button id="copyn">Copy this day's notes</button><p id="copied" role="status"></p><textarea id="fall" rows="4" readonly hidden aria-label="Notes to copy"></textarea></section>
+</main>
+<dialog id="dlg" aria-labelledby="dh"><div class="x"><h2 id="dh">Settings</h2><button id="close">Close</button></div>
+<label class="tick"><input type="checkbox" id="view"> <span><b>View only</b><br>Shows the log without letting anything be changed.</span></label>
+<hr><h3>Share with your coach</h3><p>They sign in with the Google account that can already open your sheet. This link opens the app in view-only mode.</p><button id="share">Copy link for your coach</button><p id="shared" role="status"></p>
+<hr><h3>Sheet</h3><p><a id="opens" target="_blank" rel="noopener">Open the sheet</a></p>
+<hr><h3>Sign out</h3><p id="outmsg">Signs out and removes everything this app keeps on this device. Your sheet is not affected.</p><button id="out">Sign out</button></dialog>
+<script src="config.js"></script><script src="app.js"></script>
+</body></html>
